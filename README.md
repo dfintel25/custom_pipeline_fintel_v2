@@ -191,7 +191,7 @@ py -m consumers.kafka_consumer_case
 OR
 py -m consumers.file_consumer_case
 OR
-py -m consumers.sqlite_consumer_case.py
+py -m consumers.sqlite_consumer_case
 OR
 py -m consumers.duckdb_consumer_case
 Old command, may not work due to ".py"
@@ -361,3 +361,10 @@ See the [LICENSE](LICENSE.txt) file for more.
 - Ruff by Astral Software (Linter + Formatter)
 - **SQLite Viewer by Florian Klampfer**
 - WSL by Microsoft (on Windows Machines)
+
+```
+py -m venv .venv
+.venv\Scripts\Activate
+py -m pip install --upgrade pip setuptools
+py -m pip install --upgrade -r requirements.txt
+```
